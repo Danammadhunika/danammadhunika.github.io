@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-07 burnrate SLO engine schematic</title>
+<desc>Blueprint schematic: OTel SDK and loadgen send OTLP/HTTP to a receiver and translator, which feed the engine, window rings and burn/budget evaluator. Outputs are the JSON API, /metrics and Alertmanager. The SLO YAML also drives a Prometheus rules writer.</desc>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity="0.8"/></marker>
+<marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker>
+</defs>
+<g font-family="'IBM Plex Mono', SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#f8fafc" text-transform="uppercase">
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#f8fafc" stroke-opacity="0.5"/>
+<text x="26" y="32" font-size="10">PN-07 · BURNRATE · SLO ENGINE SCHEMATIC</text>
+
+<rect x="16" y="60" width="120" height="34" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="76" y="74" text-anchor="middle">OTel SDK</text>
+<text x="76" y="86" text-anchor="middle" font-size="9" fill-opacity="0.7">/ Collector</text>
+
+<rect x="16" y="112" width="120" height="34" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="76" y="126" text-anchor="middle">Loadgen</text>
+<text x="76" y="138" text-anchor="middle" font-size="9" fill-opacity="0.7">Sim scenarios</text>
+
+<rect x="16" y="200" width="120" height="34" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="76" y="214" text-anchor="middle">SLO YAML</text>
+<text x="76" y="226" text-anchor="middle" font-size="9" fill-opacity="0.7">examples/slos</text>
+
+<rect x="16" y="252" width="120" height="34" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="76" y="266" text-anchor="middle">Rules writer</text>
+<text x="76" y="278" text-anchor="middle" font-size="9" fill-opacity="0.7">Record + alert</text>
+
+<rect x="16" y="300" width="120" height="30" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="76" y="319" text-anchor="middle">Prom rules</text>
+
+<rect x="160" y="52" width="336" height="216" fill="none" stroke="#f8fafc" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+<text x="172" y="66" font-size="9" fill-opacity="0.7">burnrate serve</text>
+
+<rect x="176" y="80" width="124" height="36" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="238" y="94" text-anchor="middle">OTLP receiver</text>
+<text x="238" y="106" text-anchor="middle" font-size="9" fill-opacity="0.7">Proto/JSON, gzip</text>
+
+<rect x="176" y="140" width="124" height="36" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="238" y="154" text-anchor="middle">Translator</text>
+<text x="238" y="166" text-anchor="middle" font-size="9" fill-opacity="0.7">Prom naming</text>
+
+<rect x="340" y="80" width="144" height="36" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="412" y="94" text-anchor="middle">Window rings</text>
+<text x="412" y="106" text-anchor="middle" font-size="9" fill-opacity="0.7">Per SLO</text>
+
+<rect x="340" y="140" width="144" height="36" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="412" y="154" text-anchor="middle">Engine</text>
+<text x="412" y="166" text-anchor="middle" font-size="9" fill-opacity="0.7">Counter deltas</text>
+
+<rect x="340" y="200" width="144" height="36" fill="#020617" stroke="#60a5fa" stroke-opacity="0.8"/>
+<text x="412" y="214" text-anchor="middle">Burn + budget</text>
+<text x="412" y="226" text-anchor="middle" font-size="9" fill-opacity="0.7">Multiwindow eval</text>
+
+<rect x="520" y="60" width="104" height="30" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="572" y="79" text-anchor="middle">JSON API</text>
+<rect x="520" y="100" width="104" height="30" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="572" y="119" text-anchor="middle">/metrics</text>
+<rect x="520" y="140" width="104" height="30" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="572" y="159" text-anchor="middle">Alertmanager</text>
+<rect x="520" y="180" width="104" height="30" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="572" y="199" text-anchor="middle">Event log</text>
+
+<polyline points="136,77 150,77 150,98 176,98" fill="none" stroke="#60a5fa" stroke-opacity="0.8" marker-end="url(#arrA)"/>
+<polyline points="136,129 150,129 150,98" fill="none" stroke="#f8fafc" stroke-opacity="0.6"/>
+<line x1="238" y1="116" x2="238" y2="140" stroke="#60a5fa" stroke-opacity="0.8" marker-end="url(#arrA)"/>
+<line x1="300" y1="158" x2="340" y2="158" stroke="#60a5fa" stroke-opacity="0.8" marker-end="url(#arrA)"/>
+<line x1="412" y1="140" x2="412" y2="116" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+<line x1="412" y1="176" x2="412" y2="200" stroke="#60a5fa" stroke-opacity="0.8" marker-end="url(#arrA)"/>
+<line x1="136" y1="217" x2="340" y2="217" stroke="#f8fafc" stroke-opacity="0.6" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+<line x1="76" y1="234" x2="76" y2="252" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+<line x1="76" y1="286" x2="76" y2="300" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+<polyline points="484,218 508,218 508,75" fill="none" stroke="#60a5fa" stroke-opacity="0.8"/>
+<line x1="508" y1="75" x2="520" y2="75" stroke="#60a5fa" stroke-opacity="0.8" marker-end="url(#arrA)"/>
+<line x1="508" y1="115" x2="520" y2="115" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+<line x1="508" y1="155" x2="520" y2="155" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+<line x1="508" y1="195" x2="520" y2="195" stroke="#f8fafc" stroke-opacity="0.6" marker-end="url(#arr)"/>
+
+<rect x="340" y="290" width="132" height="44" fill="#020617" stroke="#60a5fa" stroke-opacity="0.8"/>
+<text x="406" y="311" text-anchor="middle" font-size="16" fill="#60a5fa">8</text>
+<text x="406" y="326" text-anchor="middle" font-size="9" fill-opacity="0.7">Incident scenarios</text>
+<rect x="488" y="290" width="136" height="44" fill="#020617" stroke="#60a5fa" stroke-opacity="0.8"/>
+<text x="556" y="311" text-anchor="middle" font-size="16" fill="#60a5fa">85%</text>
+<text x="556" y="326" text-anchor="middle" font-size="9" fill-opacity="0.7">Coverage gate</text>
+</g>
+</svg>

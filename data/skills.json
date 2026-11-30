@@ -1,0 +1,99 @@
+{
+  "groups": [
+    {
+      "name": "Languages",
+      "items": [
+        "Python",
+        "SQL",
+        "Java",
+        "Go",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Generative AI",
+      "items": [
+        "LLMs",
+        "Prompt Engineering",
+        "Context Engineering",
+        "RAG",
+        "Agentic AI",
+        "AI Agents",
+        "Function Calling",
+        "AI Evaluation",
+        "LangChain"
+      ]
+    },
+    {
+      "name": "ML & Deep Learning",
+      "items": [
+        "Regression",
+        "Classification",
+        "XGBoost",
+        "LightGBM",
+        "Transformers (BERT, GPT)",
+        "Feature Engineering",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "name": "Vector Search & Retrieval",
+      "items": [
+        "Pinecone",
+        "FAISS",
+        "Chroma DB",
+        "Vector Embeddings",
+        "Semantic Search",
+        "Hybrid Search",
+        "Contextual Retrieval"
+      ]
+    },
+    {
+      "name": "MLOps & LLMOps",
+      "items": [
+        "MLflow",
+        "Kubeflow",
+        "Airflow",
+        "GitHub Actions",
+        "CI/CD",
+        "LLMOps",
+        "Model Monitoring"
+      ]
+    },
+    {
+      "name": "Backend & APIs",
+      "items": [
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "Microservices",
+        "API Development"
+      ]
+    },
+    {
+      "name": "Cloud & Deployment",
+      "items": [
+        "AWS",
+        "Azure",
+        "Azure OpenAI Service",
+        "AWS Bedrock",
+        "SageMaker",
+        "GCP Vertex AI",
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "name": "Monitoring & Analytics",
+      "items": [
+        "LLM Evaluation",
+        "AI Monitoring",
+        "Retrieval Evaluation",
+        "Latency Optimization",
+        "Cost Optimization",
+        "Pandas",
+        "NumPy"
+      ]
+    }
+  ]
+}

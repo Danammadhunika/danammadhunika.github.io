@@ -1,0 +1,31 @@
+{
+  "paragraphs": [
+    "I design, build and deploy generative AI applications: LLM-powered platforms, AI copilots, agentic workflows and retrieval-augmented generation (RAG) systems for enterprise environments."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Generative AI, RAG and AI agents"
+    },
+    {
+      "label": "Current role",
+      "value": "AI Engineer, Northern Trust"
+    },
+    {
+      "label": "Experience",
+      "value": "3+ years"
+    },
+    {
+      "label": "Base",
+      "value": "USA"
+    },
+    {
+      "label": "Degree",
+      "value": "M.S. Computer Science and IT"
+    },
+    {
+      "label": "Core stack",
+      "value": "Python, FastAPI, LangChain, LangGraph"
+    }
+  ]
+}

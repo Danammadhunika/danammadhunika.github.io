@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-08 swimring schematic</title>
+<desc>swimring member: swim.Node, ring.Ring and cache.Node share a transport mux that runs over UDP or a simulated network.</desc>
+<defs>
+<style>.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";font-size:9px;letter-spacing:0.06em;fill:#f8fafc}.h{font-size:10px}.s{opacity:.7}.v{font-size:11px;fill:#60a5fa}</style>
+<pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity=".05"/></pattern>
+<pattern id="G" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity=".09"/></pattern>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity=".7"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker>
+</defs>
+<rect width="640" height="360" fill="#020617"/>
+<rect width="640" height="360" fill="url(#g)"/>
+<rect width="640" height="360" fill="url(#G)"/>
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#f8fafc" stroke-opacity=".4"/>
+<text class="t h" x="28" y="32">PN-08 · SWIMRING · GOSSIP MEMBERSHIP, CONSISTENT RING, QUORUM CACHE</text>
+<rect x="16" y="56" width="608" height="176" fill="none" stroke="#f8fafc" stroke-opacity=".4" stroke-dasharray="4 4"/>
+<text class="t s" x="28" y="72">MEMBER · SWIMRING.NODE</text>
+<rect x="40" y="86" width="200" height="64" fill="#020617" stroke="#f8fafc" stroke-opacity=".6"/>
+<text class="t h" x="52" y="106">CACHE.NODE</text>
+<text class="t s" x="52" y="122">QUORUM · LWW · REPAIR</text>
+<text class="t s" x="52" y="136">HAND-OFF · TOMBSTONES</text>
+<rect x="300" y="86" width="200" height="64" fill="#020617" stroke="#60a5fa"/>
+<text class="t h" x="312" y="106">SWIM.NODE</text>
+<text class="t s" x="312" y="122">PROBE · SUSPECT · GOSSIP</text>
+<text class="t s" x="312" y="136">LIFEGUARD</text>
+<rect x="40" y="166" width="200" height="50" fill="#020617" stroke="#f8fafc" stroke-opacity=".6"/>
+<text class="t h" x="52" y="184">RING.RING</text>
+<text class="t s" x="52" y="200">VIRTUAL NODES · LOOKUPN</text>
+<rect x="300" y="166" width="200" height="50" fill="#020617" stroke="#f8fafc" stroke-opacity=".6"/>
+<text class="t h" x="312" y="184">TRANSPORT.MUX</text>
+<text class="t s" x="312" y="200">ONE-BYTE CHANNEL MUX</text>
+<rect x="524" y="86" width="76" height="48" fill="#020617" stroke="#60a5fa"/>
+<text class="t s" x="534" y="102">N/W/R</text>
+<text class="t v" x="534" y="122">3/2/2</text>
+<rect x="524" y="146" width="76" height="48" fill="#020617" stroke="#60a5fa"/>
+<text class="t s" x="534" y="162">GATE</text>
+<text class="t v" x="534" y="182">80%</text>
+<line x1="300" y1="118" x2="240" y2="118" stroke="#f8fafc" stroke-opacity=".7" marker-end="url(#m)"/>
+<text class="t s" x="252" y="110">EVENTS</text>
+<line x1="140" y1="150" x2="140" y2="166" stroke="#f8fafc" stroke-opacity=".7" marker-end="url(#m)"/>
+<text class="t s" x="150" y="162">REPLICAS</text>
+<line x1="400" y1="150" x2="400" y2="166" stroke="#60a5fa" marker-end="url(#ma)"/>
+<path d="M240 140 H270 V191 H300" fill="none" stroke="#f8fafc" stroke-opacity=".7" marker-end="url(#m)"/>
+<path d="M320 216 V240 H140 V262" fill="none" stroke="#f8fafc" stroke-opacity=".7" marker-end="url(#m)"/>
+<line x1="440" y1="216" x2="440" y2="262" stroke="#60a5fa" marker-end="url(#ma)"/>
+<rect x="40" y="262" width="200" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity=".6"/>
+<text class="t h" x="52" y="278">TRANSPORT.UDP</text>
+<text class="t s" x="52" y="292">WALL CLOCK</text>
+<text class="t s" x="52" y="306">REAL SOCKETS</text>
+<rect x="300" y="262" width="200" height="56" fill="#020617" stroke="#60a5fa"/>
+<text class="t h" x="312" y="278">SIM.HOST</text>
+<text class="t s" x="312" y="292">VIRTUAL CLOCK</text>
+<text class="t s" x="312" y="306">LOSS · DELAY · PARTITIONS</text>
+<text class="t s" x="40" y="336">ONE PROTOCOL CORE · INJECTED CLOCK · NO GOROUTINES IN NODES</text>
+</svg>

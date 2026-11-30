@@ -1,0 +1,60 @@
+{
+  "roles": [
+    {
+      "company": "Northern Trust",
+      "logo": "assets/images/logos/northern-trust.png",
+      "title": "AI Engineer",
+      "start": "Feb 2025",
+      "end": "Present",
+      "location": "USA",
+      "highlights": [
+        "Developed AI assistants and copilots with OpenAI APIs, LangChain, LangGraph, FastAPI and Pinecone, reducing information retrieval time by 42%.",
+        "Built RAG platforms over 250,000+ enterprise documents using vector embeddings, semantic search and contextual retrieval, improving search accuracy by 37%.",
+        "Designed agentic AI workflows with AI agents, function calling and tool integration, reducing manual effort by 34%.",
+        "Lowered response latency by 36% and reduced token costs by optimizing retrieval and prompt pipelines. Observability and evaluation frameworks cut recurring issues by 27%."
+      ],
+      "technologies": [
+        "OpenAI APIs",
+        "LangChain",
+        "LangGraph",
+        "FastAPI",
+        "Pinecone",
+        "Python",
+        "RAG",
+        "AI agents",
+        "n8n",
+        "Function calling",
+        "Hybrid search",
+        "REST APIs"
+      ]
+    },
+    {
+      "company": "Hexaware Technology",
+      "logo": "assets/images/logos/hexaware-technology.png",
+      "title": "AI/ML Engineer",
+      "start": "Jan 2022",
+      "end": "June 2023",
+      "location": "India",
+      "highlights": [
+        "Served 4,000+ agents across 25+ enterprise tenants with real-time summarization, intent detection, topic classification and guidance.",
+        "Engineered distributed Python and FastAPI services processing 2.5M conversation and workflow events daily.",
+        "Reduced p95 inference latency from 920 ms to 610 ms (34%) with vLLM prefix caching, continuous batching and Triton dynamic batching.",
+        "Built the offline and online evaluation pipeline gating every model, prompt and retrieval change across 1,500+ labeled scenarios, catching 12+ regressions before production."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Apache Spark",
+        "PySpark",
+        "Kafka",
+        "vLLM",
+        "Triton Inference Server",
+        "Kubernetes",
+        "pgvector",
+        "Redis",
+        "HNSW",
+        "Cross-encoder reranking"
+      ]
+    }
+  ]
+}

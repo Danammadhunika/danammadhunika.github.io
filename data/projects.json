@@ -1,0 +1,241 @@
+{
+  "projects": [
+    {
+      "name": "ML Journey",
+      "category": "Applied ML & AI",
+      "description": "Five end-to-end data, ML and AI projects in Python: a survival classifier, a movie recommendation engine, SQL revenue analytics, an AI resume analyzer and a job-search agent.",
+      "highlights": [
+        "81% accuracy (145/179 correct) on the Titanic survival classifier",
+        "Hybrid recommender built on a 943×943 user similarity matrix over MovieLens 100K",
+        "180+ automated tests across all projects"
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Streamlit",
+        "Scikit-learn",
+        "Pandas",
+        "SQLAlchemy",
+        "Claude API",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/ml-journey"
+      },
+      "image": "assets/images/projects/ml-journey.svg",
+      "featured": true,
+      "hero": {
+        "src": "assets/images/projects/ml-journey-hero.jpg",
+        "alt": "ML Journey — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "docwhisper",
+      "category": "Semantic search / RAG",
+      "description": "Local semantic search over your own PDFs, Markdown and text. It builds a portable embedding index, searches in plain English and answers with cited passages from a local LLM.",
+      "highlights": [
+        "Incremental indexing re-embeds only changed files and evicts stale chunks",
+        "42 offline tests using a deterministic fake embedder"
+      ],
+      "technologies": [
+        "Python",
+        "fastembed",
+        "ONNX",
+        "Ollama",
+        "pypdf",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/docwhisper"
+      },
+      "image": "assets/images/projects/docwhisper.svg",
+      "hero": {
+        "src": "assets/images/projects/docwhisper-hero.jpg",
+        "alt": "docwhisper — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "purgedcv",
+      "category": "ML evaluation",
+      "description": "Purged, embargoed walk-forward cross-validation for time series, with a harness that measures how much of a backtest's reported skill is leakage.",
+      "highlights": [
+        "Naive k-fold overstated true Sharpe by +0.755 (t=5.1) and accuracy by 8.35 pp",
+        "Purged + embargoed scores landed within noise of the truth"
+      ],
+      "technologies": [
+        "Python",
+        "Time-series CV",
+        "Least squares",
+        "Cholesky",
+        "unittest"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/purgedcv"
+      },
+      "image": "assets/images/projects/purgedcv.svg",
+      "hero": {
+        "src": "assets/images/projects/purgedcv-hero.jpg",
+        "alt": "purgedcv — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "AI-Powered Resume Analyzer",
+      "category": "LLM application",
+      "description": "An LLM application that compares résumés with job descriptions through structured document-processing and prompt workflows.",
+      "highlights": [
+        "Produces ATS match scores, missing keywords and recommendations",
+        "Consistent analysis from uploaded résumé through final recommendations"
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Claude API",
+        "Pydantic",
+        "pdfplumber",
+        "Prompt Engineering"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/ml-journey"
+      },
+      "image": "assets/images/projects/ai-resume-analyzer.svg",
+      "hero": {
+        "src": "assets/images/projects/ai-resume-analyzer-hero.jpg",
+        "alt": "AI-Powered Resume Analyzer — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "AI Job Search & Application Agent",
+      "category": "AI agents",
+      "description": "An automated Python workflow that retrieves job postings, evaluates them against résumé requirements and drafts structured application content.",
+      "highlights": [
+        "Centralized application tracking with SQLite and SQLAlchemy",
+        "100+ automated tests covering unit, integration and mocked API scenarios"
+      ],
+      "technologies": [
+        "Python",
+        "Claude API",
+        "Adzuna API",
+        "SQLAlchemy",
+        "SQLite",
+        "Pydantic",
+        "PyTest"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/ml-journey"
+      },
+      "image": "assets/images/projects/ai-job-search-agent.svg",
+      "hero": {
+        "src": "assets/images/projects/ai-job-search-agent-hero.jpg",
+        "alt": "AI Job Search & Application Agent — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "metricdiff",
+      "category": "Data quality / CI",
+      "description": "Diffs two snapshots of metrics from CSV or JSON and exits non-zero when a change is material, with percent and absolute thresholds and zero baselines.",
+      "highlights": [
+        "Prints a table or JSON report and drops straight into CI",
+        "33 tests, strict type-checking and lint"
+      ],
+      "technologies": [
+        "Python",
+        "pydantic",
+        "uv",
+        "pytest",
+        "mypy",
+        "ruff"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/metricdiff"
+      },
+      "image": "assets/images/projects/metricdiff.svg",
+      "hero": {
+        "src": "assets/images/projects/metricdiff-hero.jpg",
+        "alt": "metricdiff — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "burnrate",
+      "category": "Observability",
+      "description": "An SLO engine in Go that ingests OTLP metrics and runs multiwindow multi-burn-rate alerting with error budgets.",
+      "highlights": [
+        "8 deterministic incident scenarios emitted as real OTLP traffic",
+        "85% coverage gate in the check suite"
+      ],
+      "technologies": [
+        "Go",
+        "OpenTelemetry",
+        "OTLP",
+        "Prometheus",
+        "Alertmanager",
+        "YAML"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/burnrate"
+      },
+      "image": "assets/images/projects/burnrate.svg",
+      "hero": {
+        "src": "assets/images/projects/burnrate-hero.jpg",
+        "alt": "burnrate — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "swimring",
+      "category": "Distributed systems",
+      "description": "A from-scratch Go implementation of SWIM gossip membership with Lifeguard, a consistent-hash ring and a quorum-replicated cache. It runs over real UDP or a deterministic network simulator.",
+      "highlights": [
+        "N/W/R quorum replication (3/2/2) with read repair and hand-off",
+        "No dependencies outside the Go standard library"
+      ],
+      "technologies": [
+        "Go",
+        "SWIM gossip",
+        "Lifeguard",
+        "Consistent hashing",
+        "UDP",
+        "Quorum replication"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/swimring"
+      },
+      "image": "assets/images/projects/swimring.svg",
+      "hero": {
+        "src": "assets/images/projects/swimring-hero.jpg",
+        "alt": "swimring — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "tagvault",
+      "category": "Data systems",
+      "description": "An industrial process historian in Rust that ingests Sparkplug B over MQTT and stores data in Gorilla-encoded chunks behind a crash-safe write-ahead log.",
+      "highlights": [
+        "Pipeline error bound of 2·exc_dev + comp_dev, property-tested end to end",
+        "Crash recovery to the exact committed prefix, checked with a SIGKILL test"
+      ],
+      "technologies": [
+        "Rust",
+        "MQTT",
+        "Sparkplug B",
+        "Gorilla encoding",
+        "Write-ahead log"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/tagvault"
+      },
+      "image": "assets/images/projects/tagvault.svg",
+      "hero": {
+        "src": "assets/images/projects/tagvault-hero.jpg",
+        "alt": "tagvault — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

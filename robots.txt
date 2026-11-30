@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danammadhunika.github.io/sitemap.xml

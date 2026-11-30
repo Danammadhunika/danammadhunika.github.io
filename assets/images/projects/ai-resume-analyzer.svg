@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-04 AI-Powered Resume Analyzer schematic</title>
+<desc>Flow: resume PDF is parsed with pdfplumber, compared with a job description by the Claude API using structured prompts validated by Pydantic, then served by a FastAPI backend that returns ATS score, missing keywords and recommendations.</desc>
+<style>
+text{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";font-size:10px;letter-spacing:0.06em;fill:#f8fafc;text-transform:uppercase}
+.l{font-size:9px;opacity:0.7}
+.s{font-size:9px}
+.k{fill:#60a5fa}
+.ln{stroke:#f8fafc;stroke-opacity:0.6;stroke-width:1;fill:none}
+.ac{stroke:#60a5fa;stroke-width:1;fill:none}
+.bx{fill:#020617;stroke:#f8fafc;stroke-opacity:0.6;stroke-width:1}
+</style>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" stroke="#f8fafc" stroke-opacity="0.05" stroke-width="1" fill="none"/>
+</pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" stroke="#f8fafc" stroke-opacity="0.09" stroke-width="1" fill="none"/>
+</pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity="0.8"/>
+</marker>
+<marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<!-- title strip -->
+<rect x="16" y="16" width="608" height="26" class="bx"/>
+<text x="28" y="33">PN-04 · AI-POWERED RESUME ANALYZER · UPLOAD → PARSE → MATCH → SCORE</text>
+
+<!-- main pipeline -->
+<rect x="16" y="120" width="120" height="56" class="bx"/>
+<text x="76" y="144" text-anchor="middle">RESUME PDF</text>
+<text x="76" y="160" text-anchor="middle" class="l">UPLOAD · .PDF</text>
+
+<line x1="136" y1="148" x2="174" y2="148" class="ln" marker-end="url(#arr)"/>
+
+<rect x="176" y="120" width="120" height="56" class="bx"/>
+<text x="236" y="144" text-anchor="middle">PDFPLUMBER</text>
+<text x="236" y="160" text-anchor="middle" class="l">TEXT EXTRACTION</text>
+
+<line x1="296" y1="148" x2="334" y2="148" class="ln" marker-end="url(#arr)"/>
+
+<rect x="336" y="120" width="120" height="56" class="bx" stroke="#60a5fa" stroke-opacity="1"/>
+<text x="396" y="144" text-anchor="middle" class="k">CLAUDE API</text>
+<text x="396" y="160" text-anchor="middle" class="l">STRUCTURED PROMPT</text>
+
+<line x1="456" y1="148" x2="494" y2="148" class="ac" marker-end="url(#arrA)"/>
+
+<rect x="496" y="120" width="128" height="56" class="bx"/>
+<text x="560" y="144" text-anchor="middle">FASTAPI</text>
+<text x="560" y="160" text-anchor="middle" class="l">/ANALYZE ENDPOINT</text>
+
+<!-- support blocks feeding Claude -->
+<rect x="336" y="60" width="120" height="40" class="bx"/>
+<text x="396" y="80" text-anchor="middle">PYDANTIC</text>
+<text x="396" y="93" text-anchor="middle" class="l">OUTPUT SCHEMA</text>
+<line x1="396" y1="100" x2="396" y2="118" class="ln" marker-end="url(#arr)"/>
+
+<rect x="336" y="214" width="120" height="44" class="bx"/>
+<text x="396" y="232" text-anchor="middle">JOB DESCRIPTION</text>
+<text x="396" y="247" text-anchor="middle" class="l">TARGET TEXT</text>
+<line x1="396" y1="214" x2="396" y2="178" class="ln" marker-end="url(#arr)"/>
+
+<!-- response bus -->
+<line x1="484" y1="148" x2="484" y2="309" class="ln"/>
+<line x1="484" y1="229" x2="494" y2="229" class="ln" marker-end="url(#arr)"/>
+<line x1="484" y1="269" x2="494" y2="269" class="ln" marker-end="url(#arr)"/>
+<line x1="484" y1="309" x2="494" y2="309" class="ln" marker-end="url(#arr)"/>
+
+<rect x="496" y="214" width="128" height="30" class="bx" stroke="#60a5fa" stroke-opacity="1"/>
+<text x="560" y="233" text-anchor="middle" class="k">ATS MATCH SCORE</text>
+<rect x="496" y="254" width="128" height="30" class="bx"/>
+<text x="560" y="273" text-anchor="middle">MISSING KEYWORDS</text>
+<rect x="496" y="294" width="128" height="30" class="bx"/>
+<text x="560" y="313" text-anchor="middle">RECOMMENDATIONS</text>
+
+<!-- flow notes -->
+<rect x="16" y="220" width="300" height="100" class="bx"/>
+<text x="28" y="238" class="k">FLOW NOTES</text>
+<text x="28" y="256" class="s">INPUT    PDF → plain text via pdfplumber</text>
+<text x="28" y="272" class="s">PROMPT   resume + JD → schema-bound JSON</text>
+<text x="28" y="288" class="s">VALIDATE Pydantic rejects malformed output</text>
+<text x="28" y="304" class="s">RETURN   score · missing keywords · advice</text>
+</svg>

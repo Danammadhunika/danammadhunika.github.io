@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-03 purgedcv schematic</title>
+<desc>Block diagram: generator, splitters, model and metrics feed evaluate, which feeds the multi-seed study and the leakage report, with two readouts.</desc>
+<defs>
+<style>.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em;fill:#f8fafc}.h{font-size:10px;text-transform:uppercase}.s{font-size:9px;fill-opacity:.7}.n{font-size:20px;fill:#60a5fa}</style>
+<pattern id="m" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05"/></pattern>
+<pattern id="M" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f8fafc"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#m)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#M)"/>
+<rect x="0" y="0" width="640" height="28" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text class="t h" x="16" y="18">PN-03 · PURGEDCV · PURGED WALK-FORWARD CV, LEAKAGE REPORT</text>
+<g stroke="#f8fafc" stroke-opacity="0.6" fill="#020617">
+<rect x="16" y="56" width="150" height="44"/>
+<rect x="16" y="128" width="150" height="44"/>
+<rect x="16" y="200" width="150" height="44"/>
+<rect x="16" y="272" width="150" height="44"/>
+</g>
+<text class="t h" x="28" y="74">GENERATOR</text>
+<text class="t s" x="28" y="88">planted signal, known truth</text>
+<text class="t h" x="28" y="146">SPLITTERS</text>
+<text class="t s" x="28" y="160">k-fold, blocked, purged</text>
+<text class="t h" x="28" y="218">MODEL</text>
+<text class="t s" x="28" y="232">least squares, train-only scale</text>
+<text class="t h" x="28" y="290">METRICS</text>
+<text class="t s" x="28" y="304">accuracy, overlap-aware Sharpe</text>
+<rect x="240" y="56" width="130" height="260" fill="#020617" stroke="#60a5fa" stroke-width="1"/>
+<text class="t h" x="305" y="176" text-anchor="middle">EVALUATE</text>
+<text class="t s" x="305" y="196" text-anchor="middle">naive k-fold</text>
+<text class="t s" x="305" y="210" text-anchor="middle">walk-forward</text>
+<text class="t s" x="305" y="224" text-anchor="middle">purged + embargo</text>
+<text class="t s" x="305" y="238" text-anchor="middle">true out-of-sample</text>
+<g stroke="#f8fafc" stroke-opacity="0.7" fill="none" marker-end="url(#a)">
+<line x1="166" y1="78" x2="238" y2="78"/>
+<line x1="166" y1="150" x2="238" y2="150"/>
+<line x1="166" y1="222" x2="238" y2="222"/>
+<line x1="166" y1="294" x2="238" y2="294"/>
+</g>
+<rect x="410" y="56" width="214" height="60" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text class="t h" x="422" y="80">STUDY</text>
+<text class="t s" x="422" y="98">multi-seed, paired gaps</text>
+<rect x="410" y="150" width="214" height="70" fill="#020617" stroke="#60a5fa" stroke-width="1"/>
+<text class="t h" x="422" y="176">LEAKAGE REPORT</text>
+<text class="t s" x="422" y="194">naive vs purged vs true OOS</text>
+<text class="t s" x="422" y="208">error bars, inflation stats</text>
+<g fill="none" stroke-width="1" marker-end="url(#b)">
+<line x1="370" y1="86" x2="408" y2="86" stroke="#60a5fa"/>
+<line x1="517" y1="116" x2="517" y2="148" stroke="#60a5fa"/>
+<line x1="370" y1="200" x2="408" y2="200" stroke="#f8fafc" stroke-opacity="0.6"/>
+</g>
+<rect x="410" y="252" width="104" height="64" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text class="t n" x="420" y="284">+0.755</text>
+<text class="t s" x="420" y="302">SHARPE VS TRUTH</text>
+<rect x="520" y="252" width="104" height="64" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text class="t n" x="530" y="284">28</text>
+<text class="t s" x="530" y="302">UNIT TESTS</text>
+<text class="t s" x="16" y="338" fill-opacity="0.7">LEAKAGE = REPORTED SCORE − TRUE OUT-OF-SAMPLE SCORE</text>
+</svg>

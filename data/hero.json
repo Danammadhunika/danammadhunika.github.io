@@ -1,0 +1,51 @@
+{
+  "name": "Madhunika Danam",
+  "title": "AI/ML Engineer",
+  "summary": "AI/ML engineer with 3+ years building generative AI applications, RAG systems and AI agents. At Northern Trust I ship enterprise copilots and semantic search that cut information retrieval time by 42%. Earlier I ran low-latency LLM services for 4,000+ contact-center agents.",
+  "location": "USA",
+  "photo": {
+    "src": "assets/images/madhunika-danam.jpg",
+    "alt": "Portrait of Madhunika Danam"
+  },
+  "readouts": [
+    {
+      "value": "250,000+",
+      "label": "enterprise documents in a RAG platform"
+    },
+    {
+      "value": "42%",
+      "label": "reduction in information retrieval time"
+    },
+    {
+      "value": "4,000+",
+      "label": "agents served by Webex agent assist"
+    },
+    {
+      "value": "2.5M",
+      "label": "events processed daily at Hexaware"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/madhunika-danam-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/Danammadhunika",
+    "linkedin": "https://linkedin.com/in/danammadhunika",
+    "email": "madhunika.danam@belvionus.com",
+    "phone": "+1 667-232-9400"
+  }
+}

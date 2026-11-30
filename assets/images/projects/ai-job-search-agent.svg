@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-05 AI Job Search and Application Agent schematic</title>
+<desc>Adzuna job postings and résumé requirements feed the Claude API, which drafts structured applications. A Typer CLI drives the pipeline, and SQLAlchemy/SQLite tracks applications. 100+ automated tests.</desc>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09" stroke-width="1"/></pattern>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#f8fafc" fill-opacity="0.7"/></marker>
+<marker id="ahA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#60a5fa"/></marker>
+</defs>
+<style>
+text{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em;fill:#f8fafc;text-transform:uppercase}
+.s{font-size:10px}
+.l{font-size:9px;fill-opacity:0.7}
+.t{font-size:9px}
+</style>
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+<rect x="16" y="16" width="608" height="26" fill="none" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="1"/>
+<text class="t" x="28" y="33">PN-05 · AI JOB SEARCH &amp; APPLICATION AGENT · SYSTEM SCHEMATIC</text>
+
+<rect x="16" y="96" width="140" height="64" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text class="s" x="86" y="124" text-anchor="middle">ADZUNA API</text>
+<text class="l" x="86" y="142" text-anchor="middle">LIVE LISTINGS</text>
+
+<rect x="250" y="96" width="140" height="64" fill="#020617" stroke="#60a5fa" stroke-width="1"/>
+<text class="s" x="320" y="124" text-anchor="middle">CLAUDE API</text>
+<text class="l" x="320" y="142" text-anchor="middle">EVALUATE FIT</text>
+
+<rect x="484" y="96" width="140" height="64" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text class="s" x="554" y="124" text-anchor="middle">APPLICATION DRAFTS</text>
+<text class="l" x="554" y="142" text-anchor="middle">STRUCTURED JSON</text>
+
+<rect x="250" y="190" width="140" height="44" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text class="t" x="320" y="216" text-anchor="middle">RÉSUMÉ REQUIREMENTS</text>
+
+<rect x="16" y="262" width="140" height="52" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text class="s" x="86" y="290" text-anchor="middle">TYPER CLI</text>
+<text class="l" x="86" y="304" text-anchor="middle">ORCHESTRATOR</text>
+
+<rect x="484" y="262" width="140" height="52" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text class="s" x="554" y="290" text-anchor="middle">SQLALCHEMY</text>
+<text class="l" x="554" y="304" text-anchor="middle">SQLITE TRACKER</text>
+
+<rect x="250" y="262" width="140" height="52" fill="#020617" stroke="#60a5fa" stroke-width="1"/>
+<text class="s" x="320" y="284" text-anchor="middle" style="font-size:18px;fill:#60a5fa">100+</text>
+<text class="l" x="320" y="304" text-anchor="middle">AUTOMATED TESTS</text>
+
+<line x1="157" y1="128" x2="249" y2="128" stroke="#60a5fa" stroke-width="1" marker-end="url(#ahA)"/>
+<text class="l" x="203" y="118" text-anchor="middle">POSTINGS</text>
+<line x1="391" y1="128" x2="483" y2="128" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)"/>
+<text class="l" x="437" y="118" text-anchor="middle">DRAFTS</text>
+<line x1="320" y1="190" x2="320" y2="161" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)"/>
+<line x1="86" y1="261" x2="86" y2="161" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)"/>
+<text class="l" x="94" y="214">DRIVES</text>
+<line x1="554" y1="161" x2="554" y2="261" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)"/>
+<text class="l" x="562" y="214">TRACKS</text>
+
+<text class="l" x="16" y="340">FLOW: JOBS → FIT EVALUATION → DRAFTS → TRACKING</text>
+</svg>

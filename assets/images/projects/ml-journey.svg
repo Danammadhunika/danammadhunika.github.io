@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="IBM Plex Mono, SFMono-Regular, Consolas, monospace" letter-spacing="0.06em">
+<title>PN-01 ML Journey system schematic</title>
+<desc>Five portfolio projects feed a shared FastAPI and Streamlit stack, SQLite, and the Claude API, with three key numbers.</desc>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0 0L8 4L0 8z" fill="#f8fafc" fill-opacity="0.7"/>
+</marker>
+<marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0 0L8 4L0 8z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1"/>
+<text x="28" y="32" font-size="10" fill="#f8fafc">PN-01 &#183; ML JOURNEY &#183; FIVE PROJECTS, ONE PORTFOLIO</text>
+
+<g stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1" fill="#020617">
+<rect x="16" y="60" width="112" height="76"/>
+<rect x="140" y="60" width="112" height="76"/>
+<rect x="264" y="60" width="112" height="76"/>
+<rect x="388" y="60" width="112" height="76"/>
+<rect x="512" y="60" width="112" height="76"/>
+<rect x="140" y="180" width="112" height="40"/>
+<rect x="264" y="180" width="112" height="40"/>
+<rect x="388" y="180" width="236" height="40"/>
+<rect x="140" y="244" width="112" height="40"/>
+</g>
+
+<g font-size="10" fill="#f8fafc" text-anchor="middle">
+<text x="72" y="100">01 TITANIC</text>
+<text x="196" y="100">02 MOVIELENS</text>
+<text x="320" y="100">03 SQL REVENUE</text>
+<text x="444" y="100">04 RESUME AI</text>
+<text x="568" y="100">05 JOB AGENT</text>
+</g>
+<g font-size="9" fill="#f8fafc" fill-opacity="0.7" text-anchor="middle">
+<text x="72" y="118">LOGISTIC REG.</text>
+<text x="196" y="118">CF+CBF+HYBRID</text>
+<text x="320" y="118">CTE &#183; WINDOW FN</text>
+<text x="444" y="118">CLAUDE &#183; PROMPTS</text>
+<text x="568" y="118">TYPER &#183; CLAUDE</text>
+</g>
+
+<g font-size="9" fill="#f8fafc" text-anchor="middle">
+<text x="196" y="204">FASTAPI BACKEND</text>
+<text x="320" y="204">SQLITE DB</text>
+<text x="500" y="196" font-size="10">CLAUDE API</text>
+<text x="500" y="210" fill-opacity="0.7">STRUCTURED JSON &#183; FACT-CHECK</text>
+<text x="196" y="268">STREAMLIT UI</text>
+</g>
+
+<g fill="none" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1">
+<line x1="320" y1="136" x2="320" y2="180" marker-end="url(#ar)"/>
+<line x1="444" y1="136" x2="444" y2="180" marker-end="url(#ar)"/>
+<line x1="568" y1="136" x2="568" y2="180" marker-end="url(#ar)"/>
+<line x1="196" y1="224" x2="196" y2="244" stroke="#60a5fa" stroke-opacity="1" marker-end="url(#arA)"/>
+</g>
+<line x1="196" y1="136" x2="196" y2="180" stroke="#60a5fa" stroke-width="1" marker-end="url(#arA)"/>
+
+<g stroke="#f8fafc" stroke-opacity="0.6" stroke-width="1" fill="#020617">
+<rect x="16" y="300" width="192" height="40"/>
+<rect x="224" y="300" width="192" height="40"/>
+<rect x="432" y="300" width="192" height="40"/>
+</g>
+<g font-size="14" fill="#60a5fa">
+<text x="28" y="317">81%</text>
+<text x="236" y="317">943&#215;943</text>
+<text x="444" y="317">180+</text>
+</g>
+<g font-size="9" fill="#f8fafc" fill-opacity="0.7">
+<text x="28" y="331">TITANIC ACCURACY</text>
+<text x="236" y="331">SIMILARITY MATRIX</text>
+<text x="444" y="331">AUTOMATED TESTS</text>
+</g>
+</svg>
