@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-03 agentguard: guarded tool-call path</title>
+<desc>Schematic: user prompt and LLM feed an agent loop. Every tool call passes through a GuardedSession (policy engine, policy.yaml, approver hook, hash-chained audit log, context label) before reaching the tools. Untrusted web and mail content feeds the tools.</desc>
+<style>
+.t{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc;text-transform:uppercase}
+.s{opacity:.7}
+.m{text-anchor:middle}
+.n{font-size:14px;fill:#60a5fa}
+.bx{fill:#020617;stroke:#f8fafc;stroke-opacity:.7}
+.ln{fill:none;stroke:#f8fafc;stroke-opacity:.6}
+.ac{stroke:#60a5fa}
+</style>
+<defs>
+<pattern id="g16" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity=".05" stroke-width="1"/>
+</pattern>
+<pattern id="g80" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity=".09" stroke-width="1"/>
+</pattern>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity=".8"/>
+</marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g16)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g80)"/>
+
+<rect x="16" y="16" width="608" height="24" class="bx" fill="none"/>
+<text x="28" y="32" class="t">PN-03 · AGENTGUARD · CAPABILITY GATE FOR LLM TOOL CALLS</text>
+
+<!-- trusted input and agent loop -->
+<rect x="32" y="64" width="112" height="40" class="bx"/>
+<text x="88" y="82" class="t m">User prompt</text>
+<text x="88" y="94" class="t m s">trusted</text>
+
+<rect x="176" y="104" width="96" height="112" class="bx"/>
+<text x="224" y="164" class="t m">Agent loop</text>
+
+<rect x="32" y="176" width="112" height="40" class="bx"/>
+<text x="88" y="192" class="t m">LLM</text>
+<text x="88" y="204" class="t m s">Ollama</text>
+
+<polyline points="144,84 160,84 160,124 176,124" class="ln" marker-end="url(#a)"/>
+<line x1="144" y1="196" x2="176" y2="196" class="ln" marker-start="url(#a)" marker-end="url(#a)"/>
+
+<!-- guarded session -->
+<rect x="304" y="64" width="212" height="236" class="bx" fill="none"/>
+<text x="312" y="78" class="t">Guarded session</text>
+
+<rect x="316" y="84" width="188" height="44" class="bx"/>
+<text x="410" y="102" class="t m">Policy engine</text>
+<text x="410" y="116" class="t m s">10-stage decide</text>
+
+<rect x="316" y="148" width="90" height="26" class="bx"/>
+<text x="361" y="165" class="t m">policy.yaml</text>
+
+<rect x="414" y="148" width="90" height="26" class="bx"/>
+<text x="459" y="165" class="t m">Approver</text>
+
+<rect x="316" y="192" width="90" height="26" class="bx"/>
+<text x="361" y="209" class="t m">Audit log</text>
+
+<rect x="414" y="192" width="90" height="26" class="bx"/>
+<text x="459" y="209" class="t m">Context</text>
+
+<line x1="361" y1="148" x2="361" y2="128" class="ln" marker-end="url(#a)"/>
+<line x1="459" y1="128" x2="459" y2="148" class="ln" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="410" y="248" class="t m s">allow · approve · deny</text>
+
+<!-- key path -->
+<line x1="272" y1="160" x2="304" y2="160" class="ac" stroke-width="1" marker-end="url(#b)"/>
+<line x1="516" y1="144" x2="536" y2="144" class="ac" stroke-width="1" marker-start="url(#b)" marker-end="url(#b)"/>
+
+<!-- tools -->
+<rect x="536" y="84" width="88" height="120" class="bx" fill="none"/>
+<text x="540" y="78" class="t">Tools</text>
+<rect x="544" y="92" width="72" height="22" class="bx"/>
+<text x="580" y="106" class="t m">Files</text>
+<rect x="544" y="120" width="72" height="22" class="bx"/>
+<text x="580" y="134" class="t m">Mail</text>
+<rect x="544" y="148" width="72" height="22" class="bx"/>
+<text x="580" y="162" class="t m">Web</text>
+<rect x="544" y="176" width="72" height="22" class="bx" stroke="#60a5fa"/>
+<text x="580" y="190" class="t m">Pay</text>
+
+<!-- untrusted feed -->
+<rect x="536" y="232" width="88" height="44" class="bx" stroke-dasharray="3 3" stroke-opacity=".6"/>
+<text x="580" y="252" class="t m">Untrusted</text>
+<text x="580" y="266" class="t m s">web · mail</text>
+<line x1="580" y1="232" x2="580" y2="204" class="ln" stroke-dasharray="3 3" marker-end="url(#a)"/>
+
+<!-- readouts -->
+<rect x="32" y="232" width="112" height="36" class="bx"/>
+<text x="40" y="252" class="t n">10</text>
+<text x="40" y="264" class="t s">decision stages</text>
+
+<rect x="32" y="280" width="112" height="36" class="bx"/>
+<text x="40" y="300" class="t n">$1000</text>
+<text x="40" y="312" class="t s">pay cap / task</text>
+
+<text x="176" y="332" class="t s">only allowed or approved calls reach tools</text>
+</svg>

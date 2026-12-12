@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-09 falsehit request path</title>
+<desc>Schematic of the falsehit gateway: tenant auth, rate limit, bypass, exact key, guarded cosine hit path, circuit-breaker upstream with failover, and Decimal cost ledger.</desc>
+<defs>
+<style>
+.t{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#f8fafc}
+.s{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc;fill-opacity:.7}
+.n{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;font-size:11px;letter-spacing:.06em;fill:#60a5fa}
+.b{fill:#020617;stroke:#f8fafc;stroke-opacity:.6;stroke-width:1}
+.k{stroke:#60a5fa;stroke-opacity:1}
+.w{fill:none;stroke:#f8fafc;stroke-opacity:.6;stroke-width:1}
+.d{stroke-dasharray:3 3}
+</style>
+<pattern id="mn" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="mj" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity="0.7"/>
+</marker>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#mn)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#mj)"/>
+
+<rect x="16" y="16" width="608" height="24" class="b"/>
+<text x="28" y="32" class="t">PN-09 · FALSEHIT · TENANT-PARTITIONED GUARDED HIT PATH</text>
+
+<!-- Row 1: key path -->
+<rect x="28" y="80" width="130" height="44" class="b k"/>
+<text x="38" y="96" class="t">POST /V1/CHAT</text>
+<text x="38" y="112" class="s">BEARER KEY → TENANT</text>
+
+<rect x="183" y="80" width="130" height="44" class="b k"/>
+<text x="193" y="96" class="t">RATE LIMIT</text>
+<text x="193" y="112" class="s">TOKEN BUCKET · 429</text>
+
+<rect x="338" y="80" width="130" height="44" class="b k"/>
+<text x="348" y="96" class="t">BYPASS?</text>
+<text x="348" y="112" class="s">TEMP&gt;0.3 · TOOLS</text>
+
+<rect x="493" y="80" width="130" height="44" class="b k"/>
+<text x="503" y="96" class="t">EXACT KEY</text>
+<text x="503" y="112" class="s">PARTITION + MESSAGE</text>
+
+<path d="M158 102H181" class="w k" marker-end="url(#aa)"/>
+<path d="M313 102H336" class="w k" marker-end="url(#aa)"/>
+<path d="M468 102H491" class="w k" marker-end="url(#aa)"/>
+<path d="M558 124V154" class="w k" marker-end="url(#aa)"/>
+
+<!-- Exact hit bypasses cosine -->
+<path d="M558 80V62H170V178H181" class="w k" marker-end="url(#aa)"/>
+<text x="350" y="56" class="s">EXACT HIT</text>
+
+<!-- Row 2: semantic hit path -->
+<rect x="493" y="156" width="130" height="44" class="b"/>
+<text x="503" y="172" class="t">COSINE ≥ τ</text>
+<text x="503" y="188" class="s">TENANT PARTITION</text>
+
+<rect x="338" y="156" width="130" height="44" class="b"/>
+<text x="348" y="172" class="t">VETO GUARDS</text>
+<text x="348" y="188" class="s">NUM · NEG · OBJECT</text>
+
+<rect x="183" y="156" width="130" height="44" class="b k"/>
+<text x="193" y="172" class="t">HIT</text>
+<text x="193" y="188" class="s">SERVE CACHED</text>
+
+<path d="M493 178H470" class="w" marker-end="url(#ah)"/>
+<path d="M338 178H315" class="w" marker-end="url(#ah)"/>
+
+<!-- Readouts -->
+<rect x="28" y="156" width="130" height="44" class="b k"/>
+<text x="38" y="172" class="n">95%</text>
+<text x="38" y="188" class="s">CP BOUND · FALSE HIT</text>
+
+<rect x="28" y="232" width="130" height="44" class="b k"/>
+<text x="38" y="248" class="n">5,000</text>
+<text x="38" y="264" class="s">REPLAY · CALIBRATION</text>
+
+<!-- Miss path -->
+<path d="M403 200V230" class="w" marker-end="url(#ah)"/>
+<text x="410" y="218" class="s">MISS / VETO</text>
+
+<!-- Row 3: upstream -->
+<rect x="338" y="232" width="130" height="44" class="b"/>
+<text x="348" y="248" class="t">PRIMARY UPSTREAM</text>
+<text x="348" y="264" class="s">CIRCUIT BREAKER</text>
+
+<rect x="493" y="232" width="130" height="44" class="b"/>
+<text x="503" y="248" class="t">SECONDARY</text>
+<text x="503" y="264" class="s">FAILOVER</text>
+
+<path d="M468 254H491" class="w d" marker-end="url(#ah)"/>
+
+<!-- Ledger -->
+<path d="M248 200V294" class="w" stroke-dasharray="2 3" marker-end="url(#ah)"/>
+<path d="M403 276V294" class="w" stroke-dasharray="2 3" marker-end="url(#ah)"/>
+<path d="M558 276V294" class="w" stroke-dasharray="2 3" marker-end="url(#ah)"/>
+
+<rect x="28" y="296" width="596" height="40" class="b k"/>
+<text x="40" y="314" class="t">COST LEDGER · DECIMAL</text>
+<text x="40" y="328" class="s">TENANT · OUTCOME · TOKENS · CHARGED · AVOIDED</text>
+</svg>

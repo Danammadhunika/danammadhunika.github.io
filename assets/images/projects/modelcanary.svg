@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-05 modelcanary schematic</title>
+<desc>Client calls a FastAPI gateway that routes to production or candidate ONNX Runtime sessions. A rollout controller with error, latency and business monitors writes decisions to a hash-chained audit log.</desc>
+<defs>
+<style>
+text{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace}
+.t{font-size:9px;letter-spacing:.06em;fill:#f8fafc}
+.h{font-size:10px;letter-spacing:.06em;fill:#f8fafc}
+.s{font-size:9px;letter-spacing:.06em;fill:#f8fafc;opacity:.7}
+.m{text-anchor:middle}
+.k{font-size:11px;letter-spacing:.06em;fill:#60a5fa}
+.box{fill:#020617;stroke:#f8fafc;stroke-opacity:.6;stroke-width:1}
+.ln{stroke:#f8fafc;stroke-opacity:.6;stroke-width:1;fill:none}
+.ac{stroke:#60a5fa;stroke-width:1;fill:none}
+</style>
+<pattern id="g16" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity=".05" stroke-width="1"/>
+</pattern>
+<pattern id="g80" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity=".09" stroke-width="1"/>
+</pattern>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#f8fafc" fill-opacity=".7"/>
+</marker>
+<marker id="aa" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0,0 L8,4 L0,8 z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g16)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g80)"/>
+
+<!-- title strip -->
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#f8fafc" stroke-opacity=".4" stroke-width="1"/>
+<text x="28" y="32" class="h">PN-05 · MODELCANARY · PROGRESSIVE DELIVERY, SEQUENTIAL ROLLOUT</text>
+
+<!-- client -->
+<rect class="box" x="32" y="160" width="84" height="44"/>
+<text class="t m" x="74" y="180">CLIENT</text>
+<text class="s m" x="74" y="194">/V1/PREDICT</text>
+<line class="ac" x1="116" y1="182" x2="140" y2="182" marker-end="url(#aa)"/>
+<polyline class="ln" points="74,204 74,255 156,255" marker-end="url(#ah)"/>
+<text class="s" x="32" y="272">/V1/FEEDBACK</text>
+
+<!-- gateway -->
+<rect class="ln" x="140" y="64" width="200" height="236"/>
+<text class="s" x="152" y="80">FASTAPI GATEWAY</text>
+<rect class="box" x="156" y="92" width="168" height="28"/>
+<text class="t m" x="240" y="110">STAGE ROUTER</text>
+<rect class="box" x="156" y="140" width="168" height="30"/>
+<text class="t m" x="240" y="159">PRODUCTION MODEL</text>
+<rect class="box" x="156" y="186" width="168" height="30"/>
+<text class="t m" x="240" y="205">CANDIDATE</text>
+<rect class="box" x="156" y="240" width="168" height="30"/>
+<text class="t m" x="240" y="259">FEEDBACK STORE</text>
+<line class="ln" x1="240" y1="120" x2="240" y2="140" marker-end="url(#ah)"/>
+
+<!-- ONNX runtime -->
+<line class="ac" x1="324" y1="155" x2="384" y2="240" marker-end="url(#aa)"/>
+<line class="ac" x1="324" y1="201" x2="384" y2="252" marker-end="url(#aa)"/>
+<rect class="box" x="384" y="228" width="110" height="46"/>
+<text class="t m" x="439" y="248">ONNX RUNTIME</text>
+<text class="s m" x="439" y="263">CPU SESSIONS</text>
+
+<!-- controller -->
+<rect class="box" x="384" y="132" width="240" height="64"/>
+<text class="h" x="396" y="148">ROLLOUT CONTROLLER</text>
+<text class="t" x="396" y="164">ERROR · DISCORDANT SPRT</text>
+<text class="t" x="396" y="178">LATENCY · MIXTURE CS</text>
+<text class="t" x="396" y="192">BUSINESS · BETTING CS</text>
+<line class="ln" x1="340" y1="76" x2="384" y2="136" marker-end="url(#ah)"/>
+<line class="ln" x1="384" y1="146" x2="324" y2="106" marker-end="url(#ah)"/>
+
+<!-- audit -->
+<line class="ln" x1="504" y1="132" x2="504" y2="100" marker-end="url(#ah)"/>
+<rect class="box" x="384" y="72" width="240" height="28"/>
+<text class="t m" x="504" y="90">HASH-CHAINED AUDIT LOG</text>
+
+<!-- decision note -->
+<text class="s" x="140" y="326">DECISIONS: PROMOTE · ROLLBACK · ADVANCE</text>
+
+<!-- readouts -->
+<rect class="box" x="384" y="290" width="72" height="34"/>
+<text class="k m" x="420" y="305">3</text>
+<text class="s m" x="420" y="318">MONITORS</text>
+<rect class="box" x="464" y="290" width="72" height="34"/>
+<text class="k m" x="500" y="305">10%</text>
+<text class="s m" x="500" y="318">CANARY 1</text>
+<rect class="box" x="544" y="290" width="72" height="34"/>
+<text class="k m" x="580" y="305">50%</text>
+<text class="s m" x="580" y="318">CANARY 2</text>
+</svg>

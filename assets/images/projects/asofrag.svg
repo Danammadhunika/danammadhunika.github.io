@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-02 asofrag schematic</title>
+<desc>Handbook editions are diffed into a clause-version timeline. A question and as-of date filter to clauses in force, which are ranked by RRF fusion of BM25 and hashing embedding. A citation validator allows one re-ask, otherwise the system abstains.</desc>
+<style>
+.t{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#f8fafc;text-anchor:middle}
+.l{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#f8fafc;text-anchor:start}
+.s{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc;opacity:.7;text-anchor:middle}
+.n{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:11px;letter-spacing:.06em;fill:#60a5fa;text-anchor:middle}
+</style>
+<defs>
+<pattern id="mi" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity=".05"/></pattern>
+<pattern id="ma" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity=".09"/></pattern>
+<marker id="a" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L6 3L0 6z" fill="#f8fafc" fill-opacity=".7"/></marker>
+<marker id="k" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L6 3L0 6z" fill="#60a5fa"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#020617"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#mi)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#ma)"/>
+<rect x="0" y="0" width="640" height="28" fill="none" stroke="#f8fafc" stroke-opacity=".4"/>
+<text class="l" x="16" y="18">PN-02 · ASOFRAG · AS-OF CLAUSE RETRIEVAL</text>
+
+<g stroke="#f8fafc" stroke-opacity=".6" stroke-width="1" fill="#020617">
+<rect x="16" y="64" width="112" height="52"/>
+<rect x="176" y="64" width="112" height="52"/>
+<rect x="336" y="64" width="112" height="52"/>
+<rect x="16" y="168" width="112" height="52"/>
+<rect x="176" y="168" width="112" height="52"/>
+<rect x="336" y="168" width="112" height="52"/>
+<rect x="480" y="168" width="112" height="52"/>
+</g>
+<g stroke="#60a5fa" stroke-width="1" fill="#020617">
+<rect x="336" y="260" width="112" height="44"/>
+<rect x="480" y="260" width="112" height="44"/>
+</g>
+<rect x="480" y="318" width="112" height="24" fill="#020617" stroke="#f8fafc" stroke-opacity=".6"/>
+
+<text class="t" x="72" y="86">HANDBOOK</text>
+<text class="t" x="72" y="100">EDITIONS</text>
+<text class="t" x="232" y="86">CLAUSE DIFF</text>
+<text class="t" x="232" y="100">TIMELINE</text>
+<text class="t" x="392" y="86">BM25 + HASH</text>
+<text class="t" x="392" y="100">EMBEDDING</text>
+<text class="t" x="72" y="190">QUESTION +</text>
+<text class="t" x="72" y="204">AS-OF DATE</text>
+<text class="t" x="232" y="190">FILTER IN</text>
+<text class="t" x="232" y="204">FORCE</text>
+<text class="t" x="392" y="190">RRF FUSION</text>
+<text class="t" x="392" y="204">RANK</text>
+<text class="t" x="536" y="190">MODEL</text>
+<text class="t" x="536" y="204">JSON + CITES</text>
+<text class="t" x="392" y="280">CITED</text>
+<text class="t" x="392" y="294">ANSWER</text>
+<text class="t" x="536" y="280">CITATION</text>
+<text class="t" x="536" y="294">VALIDATOR</text>
+<text class="t" x="536" y="334">ABSTAIN</text>
+
+<g stroke="#f8fafc" stroke-opacity=".7" stroke-width="1" fill="none" marker-end="url(#a)">
+<line x1="128" y1="90" x2="176" y2="90"/>
+<line x1="288" y1="90" x2="336" y2="90"/>
+<line x1="232" y1="116" x2="232" y2="168"/>
+<line x1="392" y1="116" x2="392" y2="168"/>
+<line x1="536" y1="304" x2="536" y2="318"/>
+<polyline points="592,282 608,282 608,194 592,194" stroke-dasharray="3 3"/>
+</g>
+<g stroke="#60a5fa" stroke-width="1" fill="none" marker-end="url(#k)">
+<line x1="128" y1="194" x2="176" y2="194"/>
+<line x1="288" y1="194" x2="336" y2="194"/>
+<line x1="448" y1="194" x2="480" y2="194"/>
+<line x1="536" y1="220" x2="536" y2="260"/>
+<line x1="480" y1="282" x2="448" y2="282"/>
+</g>
+
+<g stroke="#60a5fa" stroke-opacity=".8" stroke-width="1" fill="#020617">
+<rect x="16" y="260" width="92" height="40"/>
+<rect x="116" y="260" width="92" height="40"/>
+<rect x="216" y="260" width="92" height="40"/>
+</g>
+<text class="n" x="62" y="277">5</text>
+<text class="s" x="62" y="291">EDITIONS</text>
+<text class="n" x="162" y="277">60</text>
+<text class="s" x="162" y="291">RRF K</text>
+<text class="n" x="262" y="277">1</text>
+<text class="s" x="262" y="291">RE-ASK</text>
+
+<rect x="16" y="318" width="304" height="24" fill="none" stroke="#f8fafc" stroke-opacity=".4" stroke-dasharray="3 3"/>
+<text class="l" x="26" y="334" style="font-size:9px">BASELINE: NO DATE FILTER, TIES TO NEWEST</text>
+</svg>

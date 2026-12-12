@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-06 endstate schematic</title>
+<desc>Blueprint schematic: task spec and travel DB feed a user simulator and agent. Tools write to the DB. The canonical diff, goal and policy checks produce outcomes, reported as 60 tasks and 7 fare rules.</desc>
+<style>
+.t{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#f8fafc;text-anchor:middle}
+.s{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc;fill-opacity:.7;text-anchor:middle}
+.l{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc;fill-opacity:.7;text-anchor:start}
+.h{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace;font-size:10px;letter-spacing:.06em;fill:#f8fafc;text-anchor:start}
+.n{font-family:"IBM Plex Mono",SFMono-Regular,Consolas,monospace;font-size:11px;letter-spacing:.06em;fill:#60a5fa;text-anchor:middle}
+</style>
+<defs>
+<pattern id="mn" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity="0.05"/>
+</pattern>
+<pattern id="mj" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity="0.09"/>
+</pattern>
+<marker id="ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L6 3L0 6z" fill="#f8fafc" fill-opacity="0.8"/>
+</marker>
+<marker id="ab" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L6 3L0 6z" fill="#60a5fa"/>
+</marker>
+</defs>
+
+<rect width="640" height="360" fill="#020617"/>
+<rect width="640" height="360" fill="url(#mn)"/>
+<rect width="640" height="360" fill="url(#mj)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="#020617" stroke="#f8fafc" stroke-opacity="0.4"/>
+<text x="28" y="32" class="h">PN-06 · ENDSTATE · GRADE THE END STATE, NOT THE TRANSCRIPT</text>
+
+<rect x="32" y="64" width="150" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="107" y="86" class="t">TASK SPEC · YAML</text>
+<text x="107" y="102" class="s">persona, state, goals</text>
+
+<rect x="236" y="64" width="150" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="311" y="86" class="t">TRAVEL DB</text>
+<text x="311" y="102" class="s">bookings · ledger</text>
+
+<rect x="440" y="64" width="150" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="515" y="86" class="t">CANONICAL DIFF</text>
+<text x="515" y="102" class="s">initial vs final</text>
+
+<rect x="32" y="176" width="150" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="107" y="198" class="t">USER SIMULATOR</text>
+<text x="107" y="214" class="s">deterministic FSM</text>
+
+<rect x="236" y="176" width="104" height="56" fill="#020617" stroke="#60a5fa" stroke-width="1"/>
+<text x="288" y="198" class="t">AGENT</text>
+<text x="288" y="214" class="s">scripted · LLM</text>
+
+<rect x="440" y="176" width="150" height="56" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="515" y="198" class="t">GOAL &amp; POLICY</text>
+<text x="515" y="214" class="s">goal diff + policy</text>
+
+<rect x="236" y="264" width="150" height="52" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="311" y="286" class="t">TOOLS</text>
+<text x="311" y="302" class="s">pydantic · invariants</text>
+
+<rect x="440" y="264" width="150" height="52" fill="#020617" stroke="#f8fafc" stroke-opacity="0.6"/>
+<text x="515" y="286" class="t">OUTCOME</text>
+<text x="515" y="302" class="s">pass | failure class</text>
+
+<rect x="32" y="264" width="72" height="52" fill="#020617" stroke="#60a5fa" stroke-opacity="0.8"/>
+<text x="68" y="287" class="n">60</text>
+<text x="68" y="304" class="s">TASKS</text>
+
+<rect x="110" y="264" width="72" height="52" fill="#020617" stroke="#60a5fa" stroke-opacity="0.8"/>
+<text x="146" y="287" class="n">7</text>
+<text x="146" y="304" class="s">FARE RULES</text>
+
+<path d="M182 92H236" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M386 92H440" fill="none" stroke="#60a5fa" marker-end="url(#ab)"/>
+<path d="M107 120V176" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M182 199H236" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M236 209H182" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M288 232V264" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M366 264V120" fill="none" stroke="#60a5fa" marker-end="url(#ab)"/>
+<text x="372" y="198" class="l">WRITES</text>
+<path d="M515 120V176" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M515 232V264" fill="none" stroke="#f8fafc" stroke-opacity="0.7" marker-end="url(#ah)"/>
+</svg>

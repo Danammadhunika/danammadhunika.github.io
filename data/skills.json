@@ -20,8 +20,31 @@
         "Agentic AI",
         "AI Agents",
         "Function Calling",
-        "AI Evaluation",
-        "LangChain"
+        "AI Guardrails"
+      ]
+    },
+    {
+      "name": "LLM Frameworks & APIs",
+      "items": [
+        "LangChain",
+        "LangGraph",
+        "OpenAI APIs",
+        "Azure OpenAI Service",
+        "FastAPI",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Vector Search & Retrieval",
+      "items": [
+        "Pinecone",
+        "FAISS",
+        "Chroma DB",
+        "pgvector",
+        "Vector Embeddings",
+        "Semantic Search",
+        "Hybrid Search",
+        "Contextual Retrieval"
       ]
     },
     {
@@ -37,62 +60,39 @@
       ]
     },
     {
-      "name": "Vector Search & Retrieval",
-      "items": [
-        "Pinecone",
-        "FAISS",
-        "Chroma DB",
-        "Vector Embeddings",
-        "Semantic Search",
-        "Hybrid Search",
-        "Contextual Retrieval"
-      ]
-    },
-    {
       "name": "MLOps & LLMOps",
       "items": [
         "MLflow",
-        "Kubeflow",
         "Airflow",
+        "SageMaker Pipelines",
         "GitHub Actions",
         "CI/CD",
-        "LLMOps",
-        "Model Monitoring"
-      ]
-    },
-    {
-      "name": "Backend & APIs",
-      "items": [
-        "FastAPI",
-        "Flask",
-        "REST APIs",
-        "Microservices",
-        "API Development"
-      ]
-    },
-    {
-      "name": "Cloud & Deployment",
-      "items": [
-        "AWS",
-        "Azure",
-        "Azure OpenAI Service",
-        "AWS Bedrock",
-        "SageMaker",
-        "GCP Vertex AI",
+        "vLLM",
+        "Triton Inference Server",
         "Docker",
         "Kubernetes"
       ]
     },
     {
-      "name": "Monitoring & Analytics",
+      "name": "Evaluation & Monitoring",
       "items": [
         "LLM Evaluation",
-        "AI Monitoring",
+        "Prompt Evaluation",
         "Retrieval Evaluation",
+        "AI Monitoring",
         "Latency Optimization",
-        "Cost Optimization",
-        "Pandas",
-        "NumPy"
+        "A/B Testing"
+      ]
+    },
+    {
+      "name": "Cloud & Data",
+      "items": [
+        "AWS (Bedrock, SageMaker, Lambda, S3)",
+        "Azure (Azure ML, AI Search)",
+        "GCP (BigQuery, Vertex AI)",
+        "Spark (PySpark)",
+        "Kafka",
+        "Redis"
       ]
     }
   ]

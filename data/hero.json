@@ -1,7 +1,7 @@
 {
   "name": "Madhunika Danam",
-  "title": "AI/ML Engineer",
-  "summary": "AI/ML engineer with 3+ years building generative AI applications, RAG systems and AI agents. At Northern Trust I ship enterprise copilots and semantic search that cut information retrieval time by 42%. Earlier I ran low-latency LLM services for 4,000+ contact-center agents.",
+  "title": "AI/ML Engineer | GenAI, RAG & Agentic AI",
+  "summary": "AI Engineer with 3+ years of experience designing, developing and deploying generative AI applications, LLM-powered platforms, AI agents and retrieval-augmented generation systems. I build copilots, enterprise search and workflow automation that improve retrieval accuracy and response quality.",
   "location": "USA",
   "photo": {
     "src": "assets/images/madhunika-danam.jpg",
@@ -10,15 +10,15 @@
   "readouts": [
     {
       "value": "250,000+",
-      "label": "enterprise documents in a RAG platform"
+      "label": "enterprise documents in RAG platforms"
     },
     {
       "value": "42%",
-      "label": "reduction in information retrieval time"
+      "label": "faster information retrieval at Northern Trust"
     },
     {
       "value": "4,000+",
-      "label": "agents served by Webex agent assist"
+      "label": "contact-center agents supported at Hexaware"
     },
     {
       "value": "2.5M",

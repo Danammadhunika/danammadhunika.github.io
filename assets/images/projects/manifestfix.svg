@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-07 manifestfix schematic</title>
+<desc>Manifest text passes through model extraction, lenient parse, normalization, schema and cross-field rules. Violations feed a targeted repair, a frozen-field merge and a re-check, with a review queue after two rounds.</desc>
+<defs>
+<style>.t{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#f8fafc}.s{font-size:8px;fill-opacity:.7}.c{text-anchor:middle}.n{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:20px;font-weight:600;fill:#60a5fa}.a{fill:#60a5fa}.b{fill:#020617;stroke:#f8fafc;stroke-opacity:.6;stroke-width:1}.bk{fill:#020617;stroke:#60a5fa;stroke-width:1}.w{fill:none;stroke:#f8fafc;stroke-opacity:.6;stroke-width:1}.ka{fill:none;stroke:#60a5fa;stroke-width:1}</style>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f8fafc" fill-opacity=".7"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker>
+<pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#f8fafc" stroke-opacity=".05"/></pattern>
+<pattern id="G" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f8fafc" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="640" height="360" fill="#020617"/>
+<rect width="640" height="360" fill="url(#g)"/>
+<rect width="640" height="360" fill="url(#G)"/>
+
+<rect x="16" y="16" width="608" height="26" class="b"/>
+<text x="28" y="33" class="t">PN-07 · MANIFESTFIX · LLM MANIFEST EXTRACTION REPAIR LOOP</text>
+
+<rect x="16" y="64" width="128" height="44" class="b"/>
+<text x="80" y="82" class="t c">MANIFEST TEXT</text>
+<text x="80" y="96" class="t s c">TABLE · EMAIL · BOL</text>
+<rect x="176" y="64" width="128" height="44" class="b"/>
+<text x="240" y="82" class="t c">MODEL EXTRACTION</text>
+<text x="240" y="96" class="t s c">LLM → RAW JSON</text>
+<rect x="336" y="64" width="128" height="44" class="b"/>
+<text x="400" y="82" class="t c">LENIENT JSON PARSE</text>
+<text x="400" y="96" class="t s c">VALUES UNCHANGED</text>
+<rect x="496" y="64" width="128" height="44" class="b"/>
+<text x="560" y="82" class="t c">NORMALIZE</text>
+<text x="560" y="96" class="t s c">LB→KG · CONTAINER #</text>
+
+<rect x="176" y="148" width="128" height="44" class="b"/>
+<text x="240" y="166" class="t c">ACCEPTED</text>
+<text x="240" y="180" class="t s c">SCORED VS TRUTH</text>
+<rect x="336" y="148" width="128" height="44" class="bk"/>
+<text x="400" y="166" class="t c">CROSS-FIELD RULES</text>
+<text x="400" y="180" class="t s c">9 RULES · PATHS</text>
+<rect x="496" y="148" width="128" height="44" class="b"/>
+<text x="560" y="166" class="t c">SCHEMA VALID</text>
+<text x="560" y="180" class="t s c">PYDANTIC EXTRA=FORBID</text>
+
+<rect x="176" y="236" width="128" height="44" class="b"/>
+<text x="240" y="254" class="t c">REVIEW QUEUE</text>
+<text x="240" y="268" class="t s c">REASONS ATTACHED</text>
+<rect x="336" y="236" width="128" height="44" class="bk"/>
+<text x="400" y="254" class="t c">TARGETED REPAIR</text>
+<text x="400" y="268" class="t s c">FAILED PATHS ONLY</text>
+<rect x="496" y="236" width="128" height="44" class="bk"/>
+<text x="560" y="254" class="t c">FROZEN-FIELD MERGE</text>
+<text x="560" y="268" class="t s c">PATCH OUTSIDE = DROP</text>
+
+<text x="28" y="164" class="t">RULES</text>
+<text x="28" y="178" class="t s">ISO 6346 CHECK DIGIT</text>
+<text x="28" y="192" class="t s">SUMS · NET&lt;GROSS · HS</text>
+<text x="28" y="250" class="t">FROZEN FIELDS</text>
+<text x="28" y="264" class="t s">ONLY FAILED PATHS CHANGE</text>
+
+<path class="w" marker-end="url(#m)" d="M144 86H174"/>
+<path class="w" marker-end="url(#m)" d="M304 86H334"/>
+<path class="w" marker-end="url(#m)" d="M464 86H494"/>
+<path class="w" marker-end="url(#m)" d="M560 108V146"/>
+<path class="w" marker-end="url(#m)" d="M494 170H466"/>
+<path class="w" marker-end="url(#m)" d="M334 170H306"/>
+<text x="320" y="164" class="t s c">OK</text>
+<path class="ka" marker-end="url(#ma)" d="M400 192V234"/>
+<text x="408" y="216" class="t a">VIOLATIONS</text>
+<path class="ka" marker-end="url(#ma)" d="M464 258H494"/>
+<path class="ka" marker-end="url(#ma)" d="M560 234V194"/>
+<text x="568" y="216" class="t a">RE-CHECK</text>
+<path class="w" marker-end="url(#m)" d="M334 258H306"/>
+<text x="320" y="250" class="t s c">2X</text>
+
+<rect x="16" y="296" width="180" height="48" class="b"/>
+<text x="30" y="326" class="n">300</text>
+<text x="76" y="324" class="t">SYNTHETIC DOCUMENTS</text>
+<text x="76" y="336" class="t s">OFFLINE EVAL SET</text>
+<rect x="230" y="296" width="180" height="48" class="b"/>
+<text x="244" y="326" class="n">9</text>
+<text x="290" y="324" class="t">CROSS-FIELD RULES</text>
+<text x="290" y="336" class="t s">ISO 6346 · SUMS · HS</text>
+<rect x="444" y="296" width="180" height="48" class="b"/>
+<text x="458" y="326" class="n">2</text>
+<text x="504" y="324" class="t">REPAIR ROUNDS</text>
+<text x="504" y="336" class="t s">THEN REVIEW QUEUE</text>
+</svg>

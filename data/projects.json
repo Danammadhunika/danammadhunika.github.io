@@ -1,42 +1,13 @@
 {
   "projects": [
     {
-      "name": "ML Journey",
-      "category": "Applied ML & AI",
-      "description": "Five end-to-end data, ML and AI projects in Python: a survival classifier, a movie recommendation engine, SQL revenue analytics, an AI resume analyzer and a job-search agent.",
-      "highlights": [
-        "81% accuracy (145/179 correct) on the Titanic survival classifier",
-        "Hybrid recommender built on a 943×943 user similarity matrix over MovieLens 100K",
-        "180+ automated tests across all projects"
-      ],
-      "technologies": [
-        "Python",
-        "FastAPI",
-        "Streamlit",
-        "Scikit-learn",
-        "Pandas",
-        "SQLAlchemy",
-        "Claude API",
-        "pytest"
-      ],
-      "links": {
-        "source": "https://github.com/Danammadhunika/ml-journey"
-      },
-      "image": "assets/images/projects/ml-journey.svg",
-      "featured": true,
-      "hero": {
-        "src": "assets/images/projects/ml-journey-hero.jpg",
-        "alt": "ML Journey — Concept render",
-        "caption": "Concept render"
-      }
-    },
-    {
       "name": "docwhisper",
-      "category": "Semantic search / RAG",
-      "description": "Local semantic search over your own PDFs, Markdown and text. It builds a portable embedding index, searches in plain English and answers with cited passages from a local LLM.",
+      "category": "Semantic search",
+      "description": "Local semantic search over your own documents that answers plain-English questions with inline source citations, with no cloud, server or API key.",
       "highlights": [
-        "Incremental indexing re-embeds only changed files and evicts stale chunks",
-        "42 offline tests using a deterministic fake embedder"
+        "Incremental indexing re-embeds only changed files and evicts chunks of deleted files",
+        "Portable index of chunks.jsonl, embeddings.npy and manifest.json that travels with the folder",
+        "42 offline tests using a deterministic fake embedder, so no model download is needed"
       ],
       "technologies": [
         "Python",
@@ -44,7 +15,7 @@
         "ONNX",
         "Ollama",
         "pypdf",
-        "pytest"
+        "uv"
       ],
       "links": {
         "source": "https://github.com/Danammadhunika/docwhisper"
@@ -57,183 +28,218 @@
       }
     },
     {
-      "name": "purgedcv",
-      "category": "ML evaluation",
-      "description": "Purged, embargoed walk-forward cross-validation for time series, with a harness that measures how much of a backtest's reported skill is leakage.",
+      "name": "asofrag",
+      "category": "RAG",
+      "description": "A RAG tool for HR teams that answers handbook questions using the policy clauses in force on a specified date, and validates every citation.",
       "highlights": [
-        "Naive k-fold overstated true Sharpe by +0.755 (t=5.1) and accuracy by 8.35 pp",
-        "Purged + embargoed scores landed within noise of the truth"
+        "A citation to a superseded clause version is scored wrong even when its quote matches word for word",
+        "Compared against a naive, recency-boosted retriever over a handbook with five editions",
+        "Re-asks the model once with error codes on an invalid citation, then abstains"
       ],
       "technologies": [
         "Python",
-        "Time-series CV",
-        "Least squares",
-        "Cholesky",
-        "unittest"
+        "BM25",
+        "Reciprocal rank fusion",
+        "NumPy",
+        "pydantic",
+        "RAG"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/purgedcv"
+        "source": "https://github.com/Danammadhunika/asofrag"
       },
-      "image": "assets/images/projects/purgedcv.svg",
+      "image": "assets/images/projects/asofrag.svg",
       "hero": {
-        "src": "assets/images/projects/purgedcv-hero.jpg",
-        "alt": "purgedcv — Concept render",
+        "src": "assets/images/projects/asofrag-hero.jpg",
+        "alt": "asofrag — Concept render",
         "caption": "Concept render"
       }
     },
     {
-      "name": "AI-Powered Resume Analyzer",
-      "category": "LLM application",
-      "description": "An LLM application that compares résumés with job descriptions through structured document-processing and prompt workflows.",
+      "name": "agentguard",
+      "category": "AI agent security",
+      "description": "A capability-based permission engine for LLM agent tool calls. YAML policies grant capabilities per task with argument constraints, rate limits and budgets.",
       "highlights": [
-        "Produces ATS match scores, missing keywords and recommendations",
-        "Consistent analysis from uploaded résumé through final recommendations"
+        "Ten-stage, default-deny decision procedure; the policy language rejects switching off taint approval",
+        "Hash-chained, optionally HMAC-keyed audit log that shows tampering",
+        "Scenario suite checks that injected instructions cannot move money or data"
+      ],
+      "technologies": [
+        "Python",
+        "YAML",
+        "Ollama",
+        "llama3.1:8b",
+        "mypy",
+        "uv"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/agentguard"
+      },
+      "image": "assets/images/projects/agentguard.svg",
+      "hero": {
+        "src": "assets/images/projects/agentguard-hero.jpg",
+        "alt": "agentguard — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "judgeaudit",
+      "category": "LLM evaluation",
+      "description": "A tool for ML teams that audits LLM judges for position bias, length bias and agreement with human labels, then recalculates win rates with answer lengths equalised.",
+      "highlights": [
+        "Three pass/fail gates; the CLI exits non-zero on failure so it can run in CI",
+        "Judges 600 question pairs and 300 padded pairs with 3 simulated annotators",
+        "Cohen's kappa against the human-human ceiling, with a 2,000-resample bootstrap CI"
+      ],
+      "technologies": [
+        "Python",
+        "Logistic regression",
+        "Cohen's kappa",
+        "Bootstrap CIs",
+        "YAML",
+        "CI"
+      ],
+      "links": {
+        "source": "https://github.com/Danammadhunika/judgeaudit"
+      },
+      "image": "assets/images/projects/judgeaudit.svg",
+      "hero": {
+        "src": "assets/images/projects/judgeaudit-hero.jpg",
+        "alt": "judgeaudit — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "modelcanary",
+      "category": "MLOps",
+      "description": "Progressive delivery for ML models: a FastAPI gateway serves ONNX models in shadow and canary stages, and sequential statistical tests decide promotion or rollback.",
+      "highlights": [
+        "Wald SPRT and always-valid confidence sequences watch error rate, latency and a business metric",
+        "SHA-256 hash-chained audit trail detects edits, deletions and reordering",
+        "Offline demo trains 5 scikit-learn models and runs 4 rollouts over HTTP"
       ],
       "technologies": [
         "Python",
         "FastAPI",
-        "Claude API",
-        "Pydantic",
-        "pdfplumber",
-        "Prompt Engineering"
+        "ONNX Runtime",
+        "scikit-learn",
+        "Prometheus",
+        "uv"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/ml-journey"
+        "source": "https://github.com/Danammadhunika/modelcanary"
       },
-      "image": "assets/images/projects/ai-resume-analyzer.svg",
+      "image": "assets/images/projects/modelcanary.svg",
       "hero": {
-        "src": "assets/images/projects/ai-resume-analyzer-hero.jpg",
-        "alt": "AI-Powered Resume Analyzer — Concept render",
+        "src": "assets/images/projects/modelcanary-hero.jpg",
+        "alt": "modelcanary — Concept render",
         "caption": "Concept render"
       }
     },
     {
-      "name": "AI Job Search & Application Agent",
-      "category": "AI agents",
-      "description": "An automated Python workflow that retrieves job postings, evaluates them against résumé requirements and drafts structured application content.",
+      "name": "endstate",
+      "category": "Agent evaluation",
+      "description": "A deterministic evaluation harness for travel-rebooking support agents that grades the booking database an agent leaves behind and reports pass^k reliability.",
       "highlights": [
-        "Centralized application tracking with SQLite and SQLAlchemy",
-        "100+ automated tests covering unit, integration and mocked API scenarios"
-      ],
-      "technologies": [
-        "Python",
-        "Claude API",
-        "Adzuna API",
-        "SQLAlchemy",
-        "SQLite",
-        "Pydantic",
-        "PyTest"
-      ],
-      "links": {
-        "source": "https://github.com/Danammadhunika/ml-journey"
-      },
-      "image": "assets/images/projects/ai-job-search-agent.svg",
-      "hero": {
-        "src": "assets/images/projects/ai-job-search-agent-hero.jpg",
-        "alt": "AI Job Search & Application Agent — Concept render",
-        "caption": "Concept render"
-      }
-    },
-    {
-      "name": "metricdiff",
-      "category": "Data quality / CI",
-      "description": "Diffs two snapshots of metrics from CSV or JSON and exits non-zero when a change is material, with percent and absolute thresholds and zero baselines.",
-      "highlights": [
-        "Prints a table or JSON report and drops straight into CI",
-        "33 tests, strict type-checking and lint"
+        "60 tasks graded on final database state rather than transcript similarity",
+        "Seven fare rules checked on every trial",
+        "Unbiased combinatorial pass^k estimator, validated against a rule-based agent with a closed-form answer"
       ],
       "technologies": [
         "Python",
         "pydantic",
-        "uv",
-        "pytest",
-        "mypy",
-        "ruff"
+        "YAML",
+        "pass^k",
+        "Bootstrap CIs",
+        "pytest"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/metricdiff"
+        "source": "https://github.com/Danammadhunika/endstate"
       },
-      "image": "assets/images/projects/metricdiff.svg",
+      "image": "assets/images/projects/endstate.svg",
       "hero": {
-        "src": "assets/images/projects/metricdiff-hero.jpg",
-        "alt": "metricdiff — Concept render",
+        "src": "assets/images/projects/endstate-hero.jpg",
+        "alt": "endstate — Concept render",
         "caption": "Concept render"
       }
     },
     {
-      "name": "burnrate",
-      "category": "Observability",
-      "description": "An SLO engine in Go that ingests OTLP metrics and runs multiwindow multi-burn-rate alerting with error budgets.",
+      "name": "manifestfix",
+      "category": "LLM extraction",
+      "description": "A tool for freight forwarders that extracts manifest data with an LLM, validates it against a strict schema and cross-field rules, and repairs violations before review.",
       "highlights": [
-        "8 deterministic incident scenarios emitted as real OTLP traffic",
-        "85% coverage gate in the check suite"
+        "Nine cross-field rules, including ISO 6346 container check digits and weight and package sums",
+        "Targeted repair re-asks only about the violated rule and path, with every other field frozen",
+        "Offline evaluation on 300 synthetic documents with 1,041 container lines"
       ],
       "technologies": [
-        "Go",
-        "OpenTelemetry",
-        "OTLP",
-        "Prometheus",
-        "Alertmanager",
-        "YAML"
+        "Python",
+        "pydantic",
+        "ISO 6346",
+        "JSON repair",
+        "OpenAI-compatible API",
+        "pytest"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/burnrate"
+        "source": "https://github.com/Danammadhunika/manifestfix"
       },
-      "image": "assets/images/projects/burnrate.svg",
+      "image": "assets/images/projects/manifestfix.svg",
       "hero": {
-        "src": "assets/images/projects/burnrate-hero.jpg",
-        "alt": "burnrate — Concept render",
+        "src": "assets/images/projects/manifestfix-hero.jpg",
+        "alt": "manifestfix — Concept render",
         "caption": "Concept render"
       }
     },
     {
-      "name": "swimring",
-      "category": "Distributed systems",
-      "description": "A from-scratch Go implementation of SWIM gossip membership with Lifeguard, a consistent-hash ring and a quorum-replicated cache. It runs over real UDP or a deterministic network simulator.",
+      "name": "clauseanchor",
+      "category": "Legal AI",
+      "description": "A tool for in-house legal teams that reviews contracts against a negotiation playbook and reports only findings anchored to verifiable text with character offsets.",
       "highlights": [
-        "N/W/R quorum replication (3/2/2) with read repair and hand-off",
-        "No dependencies outside the Go standard library"
+        "Anchor rate of 1.000 against 0.936 for a trust-the-model baseline",
+        "Evaluated on 120 contracts against an 8-issue playbook (960 issue labels)",
+        "Scan for \"notwithstanding\" and \"subject to\" clauses finds overrides the model never looked at"
       ],
       "technologies": [
-        "Go",
-        "SWIM gossip",
-        "Lifeguard",
-        "Consistent hashing",
-        "UDP",
-        "Quorum replication"
+        "Python",
+        "BM25",
+        "YAML",
+        "Text anchoring",
+        "OpenAI-compatible API",
+        "pytest"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/swimring"
+        "source": "https://github.com/Danammadhunika/clauseanchor"
       },
-      "image": "assets/images/projects/swimring.svg",
+      "image": "assets/images/projects/clauseanchor.svg",
       "hero": {
-        "src": "assets/images/projects/swimring-hero.jpg",
-        "alt": "swimring — Concept render",
+        "src": "assets/images/projects/clauseanchor-hero.jpg",
+        "alt": "clauseanchor — Concept render",
         "caption": "Concept render"
       }
     },
     {
-      "name": "tagvault",
-      "category": "Data systems",
-      "description": "An industrial process historian in Rust that ingests Sparkplug B over MQTT and stores data in Gorilla-encoded chunks behind a crash-safe write-ahead log.",
+      "name": "falsehit",
+      "category": "LLM infrastructure",
+      "description": "A FastAPI gateway that caches OpenAI-compatible chat calls with calibrated similarity thresholds and tenant isolation, booking cost savings only for correct hits.",
       "highlights": [
-        "Pipeline error bound of 2·exc_dev + comp_dev, property-tested end to end",
-        "Crash recovery to the exact committed prefix, checked with a SIGKILL test"
+        "Threshold fitted from a 95% Clopper-Pearson upper bound on the false-hit rate",
+        "Cache partitioned by tenant, model, system prompt and sampling parameters",
+        "Replays 5,000 labelled requests through the app with no network"
       ],
       "technologies": [
-        "Rust",
-        "MQTT",
-        "Sparkplug B",
-        "Gorilla encoding",
-        "Write-ahead log"
+        "Python",
+        "FastAPI",
+        "Clopper-Pearson",
+        "Embeddings",
+        "Decimal ledger",
+        "OpenAI-compatible API"
       ],
       "links": {
-        "source": "https://github.com/Danammadhunika/tagvault"
+        "source": "https://github.com/Danammadhunika/falsehit"
       },
-      "image": "assets/images/projects/tagvault.svg",
+      "image": "assets/images/projects/falsehit.svg",
       "hero": {
-        "src": "assets/images/projects/tagvault-hero.jpg",
-        "alt": "tagvault — Concept render",
+        "src": "assets/images/projects/falsehit-hero.jpg",
+        "alt": "falsehit — Concept render",
         "caption": "Concept render"
       }
     }
